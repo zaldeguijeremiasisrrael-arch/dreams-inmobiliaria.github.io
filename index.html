@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#18252c" name="theme-color"/>
+<meta content="Dreams Inmobiliaria Neuquén. Encontrá tu próximo hogar, vendé tu propiedad o descubrí oportunidades de inversión." name="description"/>
+<title>Dreams Inmobiliaria — Concretamos tus sueños</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<link href="assets/css/styles.css" rel="stylesheet"/><script src="assets/js/main.js"></script></head>
+<body>
+<header class="hero" id="inicio">
+<div class="hero-bg" data-parallax="0.16"></div>
+<div class="nav-wrap">
+<div class="shell">
+<nav class="nav" id="nav">
+<a aria-label="Dreams Inmobiliaria inicio" class="brand" href="index.html"><span class="brand-mark">D</span><span>DREAMS</span></a>
+<div class="nav-links">
+<a href="index.html">Inicio</a><a href="casas/index.html">Propiedades</a><a href="servicios/index.html">Servicios</a><a href="desarrollos/index.html">Desarrollos</a><a href="nosotros/index.html">Nosotros</a>
+</div>
+<div class="nav-actions"><a href="contacto/index.html">Contacto</a><a class="nav-cta" href="https://wa.me/message/LHT43YA3PG6AN1" rel="noopener" target="_blank">Hablemos ↗</a></div>
+<button aria-label="Abrir menú" class="menu-toggle" id="menuToggle">☰</button>
+</nav>
+</div>
+</div>
+<div class="shell hero-content">
+<div class="hero-kicker hero-anim"><i></i> Inmobiliaria · Neuquén</div>
+<div class="hero-grid">
+<div>
+<h1 class="hero-title">Encontrá el lugar<br/> donde empiezan <em>tus sueños.</em></h1>
+<p class="hero-desc hero-anim">Te acompañamos a encontrar, vender o invertir en propiedades en Neuquén. Experiencia, confianza y asesoramiento en cada decisión.</p>
+</div>
+<div class="hero-stats hero-anim">
+<div class="stat"><strong>529</strong><span>Matrícula profesional</span></div>
+<div class="stat"><strong>4.8/5</strong><span>Valoración publicada*</span></div>
+</div>
+</div>
+</div>
+<form class="search-panel" id="propertySearch">
+<div class="search-tabs">
+<button class="search-tab active" data-operation="Venta" type="button">Comprar</button>
+<button class="search-tab" data-operation="Alquiler" type="button">Alquilar</button>
+<button class="search-tab" data-operation="Tasación" type="button">Tasación</button>
+</div>
+<div class="search-fields">
+<div class="field"><label for="location">Ubicación</label><select id="location"><option value="">Toda Neuquén</option><option>Centro Este</option><option>Centro Oeste</option><option>Santa Genoveva</option><option>Rincón de Emilio</option><option>Centenario</option></select></div>
+<div class="field"><label for="type">Tipo de propiedad</label><select id="type"><option value="">Todas</option><option>Casa</option><option>Departamento</option><option>Terreno</option><option>Local comercial</option></select></div>
+<div class="field"><label for="budget">Presupuesto</label><select id="budget"><option value="">Sin límite</option><option>Hasta USD 100.000</option><option>USD 100.000 – 200.000</option><option>Más de USD 200.000</option></select></div>
+<button class="btn search-submit" type="submit">Buscar propiedades <span class="arrow">↗</span></button>
+</div>
+</form>
+</header>
+<main>
+<section class="section intro" id="nosotros">
+<div class="shell intro-grid">
+<div class="intro-visual">
+<img alt="Interior contemporáneo de una vivienda luminosa" class="intro-photo parallax-img" data-parallax="0.08" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"/>
+<img alt="Arquitectura residencial moderna" class="intro-small parallax-img" data-parallax="-0.05" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=800&amp;q=85"/>
+<div class="intro-stamp">Calidez<br/>inmobiliaria</div>
+</div>
+<div class="intro-text reveal">
+<span class="eyebrow">Conocé Dreams</span>
+<h2>Las mejores decisiones comienzan con <em style="font-family:var(--serif)">confianza.</em></h2>
+<p>Creemos que cada operación inmobiliaria representa mucho más que una propiedad. Por eso trabajamos con escucha activa, procesos claros y asesoramiento profesional para acompañarte en cada paso.</p>
+<a class="btn" href="#contacto">Conocé nuestro equipo <span class="arrow">↗</span></a>
+<div class="intro-note">Confianza · Seriedad · Trayectoria</div>
+</div>
+</div>
+</section>
+<section class="section listings" id="propiedades">
+<div class="shell">
+<div class="section-head reveal">
+<div><span class="eyebrow">Oportunidades seleccionadas</span><h2>Encontrá tu próximo <em style="font-family:var(--serif)">espacio.</em></h2></div>
+<p class="section-copy">Explorá algunas de las propiedades destacadas de Dreams. Cada espacio puede ser el comienzo de una nueva historia.</p>
+</div>
+<div class="property-grid">
+<article aria-label="Ver detalle: Casa en Área Centro Este" class="property-card reveal" data-detail-url="propiedades/casa-area-centro-este/index.html" data-location="Centro Este" data-operation="Venta" data-type="Casa" role="link" tabindex="0">
+<div class="property-image"><img alt="Casa contemporánea con jardín" class="parallax-img" data-parallax="0.035" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"/><span class="tag">En venta</span></div>
+<div class="property-body"><div class="property-price">USD 250.000</div><h3 class="property-title">Casa en Área Centro Este</h3><div class="property-location">Santa Fe 1086 · Neuquén</div><div class="property-meta"><span>⌂ 170 m² cubiertos</span><span>▦ 4 dorm.</span><span>♧ 3 baños</span></div><a class="card-link" href="propiedades/casa-area-centro-este/index.html" rel target>Ver propiedad <b>↗</b></a></div>
+</article>
+<article aria-label="Ver detalle: Departamento con cochera" class="property-card reveal" data-detail-url="propiedades/departamento-centro-oeste/index.html" data-location="Centro Oeste" data-operation="Alquiler" data-type="Departamento" role="link" tabindex="0">
+<div class="property-image"><img alt="Living de departamento contemporáneo" class="parallax-img" data-parallax="0.035" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"/><span class="tag">En alquiler</span></div>
+<div class="property-body"><div class="property-price">$ 3.000.000</div><h3 class="property-title">Departamento con cochera</h3><div class="property-location">Dr. Ramón 180 · Centro Oeste</div><div class="property-meta"><span>⌂ 102 m²</span><span>▦ 2 dorm.</span><span>♧ 2 baños</span></div><a class="card-link" href="propiedades/departamento-centro-oeste/index.html" rel target>Ver propiedad <b>↗</b></a></div>
+</article>
+<article aria-label="Ver detalle: Encontrá una propiedad a tu medida" class="property-card reveal" data-detail-url="propiedades/consulta-personalizada/index.html" role="link" tabindex="0">
+<div class="property-image"><img alt="Interior de una residencia luminosa" class="parallax-img" data-parallax="0.035" src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"/><span class="tag">Oportunidad</span></div>
+<div class="property-body"><div class="property-price">Consultanos</div><h3 class="property-title">Encontrá una propiedad a tu medida</h3><div class="property-location">Distintas zonas · Neuquén</div><div class="property-meta"><span>Asesoramiento</span><span>Atención personalizada</span></div><a class="card-link" href="propiedades/consulta-personalizada/index.html" rel target>Consultar opciones <b>↗</b></a></div>
+</article>
+</div>
+<div class="center-action"><a class="btn outline" href="https://dreamsinmobiliaria.com.ar/" rel="noopener" target="_blank">Ver todas las propiedades <span class="arrow">↗</span></a></div>
+</div>
+</section>
+<section class="section categories">
+<div class="shell">
+<div class="section-head reveal"><div><span class="eyebrow">Explorá posibilidades</span><h2>Un espacio para cada <em style="font-family:var(--serif)">proyecto.</em></h2></div><p class="section-copy">Desde tu primer departamento hasta una inversión para el futuro. Descubrí las opciones disponibles.</p></div>
+<div class="category-grid">
+<a class="category reveal" href="casas/index.html"><img alt="Casa" class="parallax-img" data-parallax="0.04" src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&amp;fit=crop&amp;w=800&amp;q=85"/><div class="category-info"><strong>Casas</strong><span>Espacios para vivir</span></div></a>
+<a class="category reveal" href="departamentos/index.html"><img alt="Departamento" class="parallax-img" data-parallax="0.04" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=800&amp;q=85"/><div class="category-info"><strong>Departamentos</strong><span>Tu lugar en la ciudad</span></div></a>
+<a class="category reveal" href="terrenos/index.html"><img alt="Terreno" class="parallax-img" data-parallax="0.04" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&amp;fit=crop&amp;w=800&amp;q=85"/><div class="category-info"><strong>Terrenos</strong><span>El comienzo de algo grande</span></div></a>
+<a class="category reveal" href="desarrollos/index.html"><img alt="Edificio" class="parallax-img" data-parallax="0.04" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&amp;fit=crop&amp;w=800&amp;q=85"/><div class="category-info"><strong>Desarrollos</strong><span>Invertí en el futuro</span></div></a>
+</div>
+</div>
+</section>
+<section class="section developments" id="desarrollos">
+<div class="shell">
+<div class="section-head reveal"><div><span class="eyebrow">Invertí con visión</span><h2>Proyectos que construyen <em style="font-family:var(--serif)">futuro.</em></h2></div><p class="section-copy">Conocé desarrollos inmobiliarios destacados y oportunidades para invertir en Neuquén.</p></div>
+<div class="development-feature reveal">
+<div class="development-image"><img alt="Edificio residencial de arquitectura contemporánea" class="parallax-img" data-parallax="0.06" src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"/></div>
+<div class="development-content"><span class="overline">Desarrollo destacado · Neuquén Capital</span><h3>Torre Botánica</h3><p>Descubrí una propuesta residencial pensada para quienes buscan calidad, diseño y una ubicación estratégica. Consultá disponibilidad y detalles del proyecto.</p><a class="btn" href="https://wa.me/message/LHT43YA3PG6AN1" rel="noopener" target="_blank">Consultar desarrollo <span class="arrow">↗</span></a></div>
+</div>
+</div>
+</section>
+<section class="section services" id="servicios">
+<div class="shell">
+<div class="section-head reveal"><div><span class="eyebrow">Cómo podemos ayudarte</span><h2>Un equipo cerca tuyo, en cada <em style="font-family:var(--serif)">decisión.</em></h2></div><p class="section-copy">Te brindamos acompañamiento integral, desde la primera consulta hasta concretar tu operación.</p></div>
+<div class="service-list">
+<a class="service-row reveal" href="https://wa.me/message/LHT43YA3PG6AN1"><span class="service-number">01</span><h3>Compra y venta</h3><p>Asesoramiento y acompañamiento para concretar operaciones con seguridad.</p><span class="service-arrow">↗</span></a>
+<a class="service-row reveal" href="https://wa.me/message/LHT43YA3PG6AN1"><span class="service-number">02</span><h3>Alquileres</h3><p>Encontramos alternativas y te acompañamos durante todo el proceso.</p><span class="service-arrow">↗</span></a>
+<a class="service-row reveal" href="https://wa.me/message/LHT43YA3PG6AN1"><span class="service-number">03</span><h3>Tasaciones</h3><p>Conocé el valor de tu propiedad con asesoramiento inmobiliario.</p><span class="service-arrow">↗</span></a>
+<a class="service-row reveal" href="https://wa.me/message/LHT43YA3PG6AN1"><span class="service-number">04</span><h3>Administración</h3><p>Gestión integral y seguimiento para propietarios e inquilinos.</p><span class="service-arrow">↗</span></a>
+</div>
+</div>
+</section>
+<section class="valuation" id="tasaciones">
+<div class="valuation-bg" data-parallax="0.12"></div>
+<div class="shell"><div class="valuation-content reveal"><span class="eyebrow">Para propietarios</span><h2>Tu propiedad merece encontrar a su <em style="font-family:var(--serif)">próximo dueño.</em></h2><p>Contanos sobre tu inmueble. Nuestro equipo puede orientarte para conocer su valor y definir los próximos pasos para comercializarlo.</p><a class="btn light" href="https://wa.me/message/LHT43YA3PG6AN1" rel="noopener" target="_blank">Quiero tasar mi propiedad <span class="arrow">↗</span></a></div></div>
+</section>
+<section class="section testimonials">
+<div class="shell">
+<div class="quote-card reveal"><div class="quote-mark">“</div><span class="eyebrow">La experiencia Dreams</span><blockquote>La confianza se construye escuchando, acompañando y estando presentes en cada paso.</blockquote><div class="review-stars">★★★★★</div><div class="reviewer">Dreams Inmobiliaria · Neuquén</div></div>
+</div>
+</section>
+</main>
+<footer id="contacto">
+<div class="shell">
+<div class="footer-top">
+<div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark">D</span><span>DREAMS</span></a><p>Concretamos tus sueños. Acompañamiento inmobiliario, confianza y asesoramiento en Neuquén.</p></div>
+<div><h4>Explorá</h4><div class="footer-links"><a href="casas/index.html">Propiedades</a><a href="desarrollos/index.html">Desarrollos</a><a href="servicios/index.html">Servicios</a><a href="nosotros/index.html">Nosotros</a></div></div>
+<div><h4>Contacto</h4><div class="footer-links"><a href="tel:+542996294381">+54 299 629 4381</a><a href="mailto:comercial@dreamsinmobiliaria.com.ar">comercial@dreamsinmobiliaria.com.ar</a><a href="https://wa.me/message/LHT43YA3PG6AN1">WhatsApp</a></div></div>
+<div><h4>Encontranos</h4><div class="footer-links"><span>Boulevard 25 de Mayo 233</span><span>Piso 4 · Oficina 4</span><span>Neuquén, Argentina</span><span>Lun. a vie. · 9 a 16 hs</span><a href="https://maps.google.com/?q=-38.9757269,-68.0661178" rel="noopener" target="_blank">Cómo llegar ↗</a></div></div>
+</div>
+<div class="footer-bottom"><span>© 2026 DREAMS INMOBILIARIA · MAT. 529 (CMYCPN)</span><span>CONCRETAMOS TUS SUEÑOS</span><a href="https://instagram.com/dreamsinmobiliarianqn" rel="noopener" target="_blank">INSTAGRAM ↗</a></div>
+</div>
+</footer>
+<a aria-label="Contactar por WhatsApp" class="whatsapp" href="https://wa.me/message/LHT43YA3PG6AN1" rel="noopener" target="_blank">
+<svg fill="none" height="32" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M18.403 5.633A8.919 8.919 0 0 0 12.053 3c-4.948 0-8.976 4.027-8.978 8.977 0 1.582.413 3.125 1.196 4.482L3 21l4.708-1.235a8.91 8.91 0 0 0 4.343 1.122h.004c4.947 0 8.975-4.027 8.977-8.977a8.903 8.903 0 0 0-2.629-6.277zm-6.35 13.812h-.003a7.432 7.432 0 0 1-3.791-1.048l-.272-.162-2.818.739.751-2.747-.177-.282a7.448 7.448 0 0 1-1.141-3.971c.002-4.114 3.35-7.462 7.467-7.462 1.992.001 3.864.777 5.271 2.186A7.417 7.417 0 0 1 19.51 11.98c-.002 4.114-3.35 7.465-7.457 7.465zm4.095-5.586c-.225-.113-1.327-.655-1.533-.73-.205-.075-.355-.113-.504.112-.15.225-.579.73-.71.879-.13.15-.262.168-.487.056-.225-.113-.949-.349-1.809-1.116-.668-.596-1.12-1.332-1.251-1.557-.13-.225-.014-.347.098-.459.102-.102.225-.262.338-.393.113-.131.15-.225.225-.375.075-.15.038-.281-.019-.393-.056-.113-.504-1.217-.691-1.666-.182-.438-.367-.378-.504-.385a2.6 2.6 0 0 0-.431-.008c-.15 0-.393.056-.599.281-.206.225-.786.768-.786 1.872 0 1.104.804 2.171.916 2.321.113.15 1.582 2.415 3.832 3.387.535.231.953.369 1.279.472.537.171 1.026.146 1.413.089.431-.064 1.327-.542 1.515-1.066.187-.524.187-.973.131-1.067-.056-.094-.206-.15-.431-.262z" fill="#ffffff" fill-rule="evenodd"></path>
+</svg>
+</a>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+ let operation='Venta';
+ document.querySelectorAll('.search-tab').forEach(tab=>tab.addEventListener('click',()=>{
+  document.querySelectorAll('.search-tab').forEach(t=>t.classList.remove('active'));tab.classList.add('active');
+  operation=tab.dataset.operation;
+  document.querySelector('.search-submit').innerHTML=(operation==='Tasación'?'Solicitar tasación':'Buscar propiedades')+' <span class="arrow">↗</span>';
+ }));
+ const form=document.getElementById('propertySearch');
+ if(form) form.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(operation==='Tasación'){location.href='servicios/index.html#tasaciones';return;}
+  const type=document.getElementById('type').value;
+  const target=type==='Casa'?'casas/index.html':type==='Departamento'?'departamentos/index.html':type==='Terreno'?'terrenos/index.html':'casas/index.html';
+  location.href=target;
+ });
+});
+</script></body>
+</html>
